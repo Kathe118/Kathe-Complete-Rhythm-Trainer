@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interacción - Complete Rhythm Trainer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎶 Interacción y demostración</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="funcionamiento.html">Funcionamiento</a>
+      <a href="interaccion.html">Interacción</a>
+    </nav>
+  </header>
+
+  <section class="demo">
+    <h2>Prueba interactiva</h2>
+    <p>Haz clic en los botones para simular una práctica rítmica en vivo:</p>
+
+    <div class="botones">
+      <button class="demo-btn" onclick="playSound('beat1')">Pulso 4/4</button>
+      <button class="demo-btn" onclick="playSound('beat2')">Tresillo</button>
+      <button class="demo-btn" onclick="playSound('beat3')">Polirritmo</button>
+      <button class="stop-btn" onclick="stopAllSounds()">🔇 Detener todo</button>
+    </div>
+
+    <audio id="beat1" src="Pulso 4-4.dat.unknown"></audio>
+    <audio id="beat2" src="poliritmico.unknown"></audio>
+    <audio id="beat3" src="tresillo.unknown"></audio>
+
+     <!-- Animación del ritmo -->
+    <div class="visualizer">
+      <div class="circle" id="beat-circle"></div>
+    </div>
+
+   
+  </section>
+
+  <footer>
+    <p>© 2025 Presentación de Complete Rhythm Trainer |Katherine Gutièrrez</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
